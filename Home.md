@@ -24,5 +24,9 @@ Servidor de aplicação: Wildfly 9 ou superior.
 
 2. Criar um datasource para o banco grrecurso no arquivo standalone.xml
 
-3. Popular a tabela usuario, usuario_role, role para poder logar no sistema.
+3. Importar o banco de dados a partir do script grrecurso.sql
+
+4. Para logar no sistema GRRecurso utilizar:
+   Login: developer@test.com
+   Senha: welcome1
 
