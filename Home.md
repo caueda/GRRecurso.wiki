@@ -1,5 +1,11 @@
 # Projeto de Estudo JavaServer Faces.
 
+Projeto criado para estudos e avaliações de frameworks.
+A ultima atualização incorporou algumas telas para listagem e pequenas edições na tabela de usuários construídas com a tecnologia Angular 2. A funcionalidade está disponível logo que se loga na aplicação, através de um botão "Go Angular".
+Nos testes iniciais, a página se encontra liberada (não precisa de login), para tanto, basta acessar a URL:
+http://host:port/<contexto da aplicação>/angular/usuario
+
+
 **Requisitos:**
 
 Maven instalado e configurado.
@@ -27,6 +33,6 @@ Servidor de aplicação: Wildfly 9 ou superior.
 3. Importar o banco de dados a partir do script grrecurso.sql
 
 4. Para logar no sistema GRRecurso utilizar:
-   Login: developer@test.com
+   Login: admin@admin.com
    Senha: welcome1
 
